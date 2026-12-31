@@ -1,1 +1,11 @@
-{"rewrites":[{"source":"/api/:jalur","destination":"/api?jalur=:jalur"}]}
+{
+  "version": 2,
+  "builds": [
+    {"src": "index.js", "use": "@vercel/node"},
+    {"src": "index.html", "use": "@vercel/static"}
+  ],
+  "routes": [
+    {"src": "/api/(.*)", "dest": "/index.js?jalur=$1"},
+    {"src": "/(.*)", "dest": "/index.html"}
+  ]
+}
