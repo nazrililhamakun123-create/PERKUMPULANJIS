@@ -1548,7 +1548,7 @@ function startWelcome(){
 <script>
 // ---------- DATABASE: SATU-SATUNYA TEMPAT DATA PEMAIN DIBACA DAN DITULIS ----------
 // Kosong = simpan di perangkat. Isi alamat server (https://...) untuk pakai database online.
-const API_URL = '';
+const API_URL = '/api';
 (() => {
   const baca = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
   const tulisLokal = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
